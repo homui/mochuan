@@ -1,0 +1,27 @@
+name: Windows build and offline tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build application with sample data
+        shell: pwsh
+        run: .\src\Build.ps1 -ExampleCatalog
+      - name: Run offline regression tests
+        shell: pwsh
+        run: .\src\Build.ps1 -Target Test -ExampleCatalog
+      - name: Verify source and portable packaging
+        shell: pwsh
+        run: .\scripts\New-Release.ps1

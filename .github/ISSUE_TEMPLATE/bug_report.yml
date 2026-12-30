@@ -1,0 +1,40 @@
+name: 报告问题
+description: 复现崩溃、显示错误或行情差异
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: 请先遮住账户、路径、自选组名和持仓。安全问题按 SECURITY.md 私下报告。
+  - type: input
+    id: environment
+    attributes:
+      label: 墨窗版本与运行环境
+      placeholder: 4.10，Windows 11，缩放 125%，便携版
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 功能
+      options:
+        - 自选与分组
+        - 分时、K 线与盘口
+        - 板块与全市场
+        - 一行模式与快捷键
+        - 构建、安装或其他
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 最短复现步骤
+      description: 行情差异请列出来源、公开示例代码、北京时间、周期和复权方式。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期与实际结果
+      description: 可粘贴已脱敏的提示文字或截图。不要上传真实自选库或完整配置。
+    validations:
+      required: true
