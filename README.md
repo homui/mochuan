@@ -4,6 +4,16 @@
 
 **4.10** · Windows 10 / 11 · C# WinForms · .NET Framework 4.8 · [MIT](LICENSE)
 
+## 下载 Windows 版
+
+| [**下载安装版（EXE）**](https://github.com/homui/mochuan/releases/download/v4.10.0/mochuan-4.10-setup.exe) | [**下载便携版（ZIP）**](https://github.com/homui/mochuan/releases/download/v4.10.0/mochuan-4.10-portable.zip) |
+| --- | --- |
+| 运行安装程序，从开始菜单打开「墨窗」。 | 解压全部文件，双击 `InkBar410.exe` 即可运行。 |
+
+两个版本功能相同，任选一个即可。公开版内置 **17 只示例股票**，可读取本机自选、手动添加或加载全市场名单。程序尚未签名。
+
+[版本说明与全部附件](https://github.com/homui/mochuan/releases/tag/v4.10.0) · [SHA-256 校验值](https://github.com/homui/mochuan/releases/download/v4.10.0/SHA256SUMS.txt)
+
 [查看 18 张大图与操作说明](docs/GALLERY.md) · [快速指南](installer/快速指南.txt) · [源码构建](docs/DEVELOPMENT.md) · [版本记录](CHANGELOG.md)
 
 ![平安银行日 K、成交量、五档盘口和展开的分时成交明细并排显示](docs/images/book.png)
@@ -62,7 +72,7 @@
 2. 已有东方财富或同花顺电脑版时，在「自选来源」选择本机自选库。墨窗只读取外部自选，新增的股票和分组保存到「我的自选」。
 3. 需要报价时点右下角「启用行情」。全市场、成分股列表中的「＋」和走势图上的「＋ 自选」都能直接选组。
 
-公开源码默认附带 **17 只示例股票**。完整名录可以在[本机生成](docs/DEVELOPMENT.md#离线名录)。也可加载全市场名单，或直接输入六位代码、空格和名称。
+如果离线名录里搜不到目标股票，可以直接输入六位代码、空格和名称。自行编译时也可[在本机生成完整名录](docs/DEVELOPMENT.md#离线名录)。
 
 ## 快捷键
 
@@ -84,7 +94,7 @@
 .\src\InkBar410.exe
 ```
 
-如果使用发布附件，便携包解压后运行 `InkBar410.exe`。安装包按当前用户安装，可在 Windows 设置中卸载。程序尚未签名，建议从可信来源获取并检查发布校验值。
+只想使用墨窗，可以直接[下载 Windows 版](#下载-windows-版)。安装版按当前用户安装，可在 Windows 设置中卸载。
 
 ## 行情与隐私
 
